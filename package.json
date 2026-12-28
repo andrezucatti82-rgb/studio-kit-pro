@@ -38,8 +38,8 @@
     "curadoria": "node tools/curadoria/cli.mjs"
   },
   "dependencies": {
-    "@remotion/bundler": "4.0.540",
-    "@remotion/cli": "4.0.540",
+    "@remotion/bundler": "4.0.551",
+    "@remotion/cli": "4.0.551",
     "@remotion/renderer": "4.0.540",
     "react": "19.2.0",
     "react-dom": "19.2.0",
